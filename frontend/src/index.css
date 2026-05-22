@@ -1,0 +1,187 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Primary */
+    --color-primary: #2563EB;
+    --color-primary-light: #DBEAFE;
+
+    /* Sidebar */
+    --color-sidebar-bg: #0F172A;
+
+    /* Backgrounds */
+    --color-content-bg: #F8FAFC;
+    --color-surface: #FFFFFF;
+    --color-border: #E2E8F0;
+
+    /* Text */
+    --color-text-primary: #0F172A;
+    --color-text-secondary: #64748B;
+
+    /* Severity — Success */
+    --color-success: #16A34A;
+    --color-success-bg: #DCFCE7;
+    --color-success-text: #15803D;
+
+    /* Severity — Warning */
+    --color-warning: #D97706;
+    --color-warning-bg: #FEF3C7;
+    --color-warning-text: #B45309;
+
+    /* Severity — Danger */
+    --color-danger: #DC2626;
+    --color-danger-bg: #FEE2E2;
+    --color-danger-text: #B91C1C;
+
+    /* Severity — Info */
+    --color-info: #0891B2;
+    --color-info-bg: #CFFAFE;
+    --color-info-text: #0E7490;
+
+    /* Neutral */
+    --color-neutral: #94A3B8;
+    --color-neutral-bg: #F1F5F9;
+    --color-neutral-text: #64748B;
+
+    /* Chart palette */
+    --color-chart-1: #2563EB;
+    --color-chart-2: #16A34A;
+    --color-chart-3: #D97706;
+    --color-chart-4: #DC2626;
+    --color-chart-expected: #CBD5E1;
+  }
+
+  body {
+    background-color: var(--color-content-bg);
+    color: var(--color-text-primary);
+    @apply antialiased;
+  }
+}
+
+@layer components {
+  /* ── Buttons ──────────────────────────────────────────────────────────────── */
+  .btn-primary {
+    background-color: var(--color-primary);
+    @apply hover:opacity-90 text-white px-4 py-2 rounded-lg font-medium transition-all disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-secondary {
+    @apply bg-white hover:bg-gray-50 text-gray-700 border border-gray-300 px-4 py-2 rounded-lg font-medium transition-colors;
+  }
+  .btn-danger {
+    background-color: var(--color-danger);
+    @apply hover:opacity-90 text-white px-4 py-2 rounded-lg font-medium transition-all;
+  }
+
+  /* ── Cards ────────────────────────────────────────────────────────────────── */
+  .card {
+    background-color: var(--color-surface);
+    border-color: var(--color-border);
+    @apply rounded-xl border shadow-sm;
+  }
+
+  /* ── Severity badges ─────────────────────────────────────────────────────── */
+  .badge-high {
+    background-color: var(--color-danger-bg);
+    color: var(--color-danger-text);
+    @apply px-2 py-0.5 rounded-full text-xs font-semibold;
+  }
+  .badge-medium {
+    background-color: var(--color-warning-bg);
+    color: var(--color-warning-text);
+    @apply px-2 py-0.5 rounded-full text-xs font-semibold;
+  }
+  .badge-low {
+    background-color: var(--color-success-bg);
+    color: var(--color-success-text);
+    @apply px-2 py-0.5 rounded-full text-xs font-semibold;
+  }
+  .badge-info {
+    background-color: var(--color-info-bg);
+    color: var(--color-info-text);
+    @apply px-2 py-0.5 rounded-full text-xs font-semibold;
+  }
+  .badge-neutral {
+    background-color: var(--color-neutral-bg);
+    color: var(--color-neutral-text);
+    @apply px-2 py-0.5 rounded-full text-xs font-semibold;
+  }
+
+  /* ── Table row hover ─────────────────────────────────────────────────────── */
+  .table-row-hover:hover {
+    background-color: var(--color-primary-light);
+    @apply transition-colors cursor-pointer;
+  }
+
+  /* ── Skeleton loader ─────────────────────────────────────────────────────── */
+  .skeleton {
+    background: linear-gradient(90deg, #e2e8f0 25%, #f1f5f9 50%, #e2e8f0 75%);
+    background-size: 200% 100%;
+    animation: skeleton-shimmer 1.5s infinite;
+    @apply rounded;
+  }
+
+  @keyframes skeleton-shimmer {
+    0%   { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+  }
+
+  /* ── KPI cards ───────────────────────────────────────────────────────────── */
+  .kpi-card {
+    @apply card p-5 flex items-center gap-4 min-w-0;
+  }
+  .kpi-value {
+    @apply text-3xl font-extrabold leading-none tracking-tight;
+  }
+  .kpi-label {
+    @apply text-xs font-medium text-gray-500 mt-0.5 truncate;
+  }
+
+  /* ── Empty state ─────────────────────────────────────────────────────────── */
+  .empty-state {
+    @apply card flex flex-col items-center justify-center text-center py-20 px-8;
+  }
+  .empty-state-icon {
+    @apply w-16 h-16 rounded-2xl flex items-center justify-center mb-4;
+    background-color: var(--color-primary-light);
+  }
+  .empty-state-title {
+    @apply text-lg font-semibold mb-2;
+    color: var(--color-text-primary);
+  }
+  .empty-state-body {
+    @apply text-sm max-w-sm leading-relaxed mb-6;
+    color: var(--color-text-secondary);
+  }
+
+  /* ── Severity color helpers ──────────────────────────────────────────────── */
+  .severity-info {
+    background-color: var(--color-info-bg);
+    color: var(--color-info-text);
+    border-color: var(--color-info);
+  }
+  .severity-success {
+    background-color: var(--color-success-bg);
+    color: var(--color-success-text);
+    border-color: var(--color-success);
+  }
+  .severity-warning {
+    background-color: var(--color-warning-bg);
+    color: var(--color-warning-text);
+    border-color: var(--color-warning);
+  }
+  .severity-danger {
+    background-color: var(--color-danger-bg);
+    color: var(--color-danger-text);
+    border-color: var(--color-danger);
+  }
+
+  /* ── Responsive table wrapper ─────────────────────────────────────────────── */
+  .table-responsive {
+    @apply overflow-x-auto -mx-0;
+  }
+  .table-responsive table {
+    @apply min-w-full;
+  }
+}
