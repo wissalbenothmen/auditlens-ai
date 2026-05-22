@@ -16,7 +16,7 @@ celery==5.4.0
 kombu==5.4.2
 
 # Elasticsearch
-elasticsearch[async]==8.13.2
+elasticsearch[async]==9.4.0
 
 # AI / ML
 openai==1.58.1
