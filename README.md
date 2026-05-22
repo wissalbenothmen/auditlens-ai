@@ -71,7 +71,7 @@ flowchart LR
 
 ### CFO interview detail
 
-<img src="docs/screenshots/03_cfo_interview.png" alt="CFO management interview transcript with risk-signal annotations." width="640">
+<img src="docs/screenshots/08_cfo_interview.png" alt="CFO management interview transcript with risk-signal annotations." width="640">
 
 ### Workpapers with fraud detail
 
@@ -83,19 +83,19 @@ flowchart LR
 
 ### Sampling
 
-<img src="docs/screenshots/06_sampling.png" alt="Audit sampling configuration screen." width="640">
+<img src="docs/screenshots/10_sampling.png" alt="Audit sampling configuration screen." width="640">
 
 ### Audit trail
 
-<img src="docs/screenshots/07_audit_trail.png" alt="Hash-chained immutable audit trail entries." width="640">
+<img src="docs/screenshots/12_audit_trail.png" alt="Hash-chained immutable audit trail entries." width="640">
 
 ### Reconciliation
 
-<img src="docs/screenshots/08_reconciliation.png" alt="Reconciliation view across multiple sub-ledgers." width="640">
+<img src="docs/screenshots/09_reconciliation.png" alt="Reconciliation view across multiple sub-ledgers." width="640">
 
 ### Dashboard
 
-<img src="docs/screenshots/09_dashboard.png" alt="Engagement dashboard overview." width="640">
+<img src="docs/screenshots/06_dashboard.png" alt="Engagement dashboard overview." width="640">
 
 ## Stack
 
