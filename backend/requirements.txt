@@ -39,7 +39,7 @@ reportlab==4.2.5
 pypdf==5.1.0
 
 # Cryptography (audit trail signing)
-cryptography==44.0.0
+cryptography==50.0.0
 
 # Rate limiting
 slowapi==0.1.9
